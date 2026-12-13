@@ -1,8 +1,8 @@
 
-# Hi, I’m @LeandroTsa
-- 🌱 I’m currently learning PHP
-- 💞️ I’m looking for a job ...
-- 📫 I usually play video games.
+# Hola, Soy Valentin 
+- 🌱 Actualmente estoy aprendiendo PHP
+- 💞️ Estoy en busqueda laboral en el rubro de la informatica
+- 📫 Suelo jugar a video juegos como distraccion
  ## My enviroment
  ![Dekstop]<img width="1366" height="737" alt="desktop" src="https://github.com/user-attachments/assets/cc2bb9a2-9adc-4ede-91d2-f2e45b68af06" />
 
